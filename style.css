@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: forestgreen;
+    padding: 200px;
+    
+}
+.bolok {
+    height: 300px ;
+    border: 5px  solid  blue; 
+ display: flex;
+ 
+ flex-direction: column;
+ 
+ flex-wrap:wrap ;
+ align-content: flex-start; 
+ gap: 10PX 50PX; 
+
+}
+
+.box{
+    flex: 0 0 300px ;
+    flex-basis: 300px;
+    width: 150px;
+    height: 150px;
+    background-color: rgb(80, 112, 255);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 20px ;
+    font-size: 34px; 
+    image-rendering: u1('/image/toremt6aa72.web/')
+
+}
+
+.b1{
+    /*flex-grow: 1;*/
+    order: 1;
+}
+.b2{
+    flex-grow: 5;
+    order: 2;
+    image-rendering: U1('/iamge/tortel4.web/');
+}
+.b3{
+    /*align-self: ;*/
+    order: 3;
+
+    image-rendering: u1('/image/poheks.web') 
+  flex flex-wrap ; 
+  height:  590px;
+  background-color: bisque;
+}
+.b4{
+    order: 4;
+}
